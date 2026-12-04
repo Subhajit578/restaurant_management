@@ -6,31 +6,34 @@ import pandas as pd
 
 
 def convert(xlsx_path):
+    """Turn one Excel file into a JSON file next to it."""
     sheets = pd.read_excel(xlsx_path, sheet_name=None)
-    out = {}
-    for name, df in sheets.items():
-        df = df.dropna(how="all")   
-        df.columns = [str(c).strip() for c in df.columns]
-        if list(df.columns) == ["Field", "Value"]:
-            out[name] = dict(zip(df["Field"], df["Value"]))
-        else:
-            out[name] = json.loads(df.to_json(orient="records"))
-    json_path = Path(xlsx_path).with_suffix(".json")    
-    json_path.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
+    data = {name: json.loads(df.to_json(orient="records")) for name, df in sheets.items()}
+    json_path = Path(xlsx_path).with_suffix(".json")
+    json_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
     return json_path
 
 
-def convert_paths(paths):
-    for p in map(Path, paths):
-        if not p.exists():
-            print("not found:", p)
+def load_menu(json_path):
+    """Return the list of menu items from a JSON file."""
+    return json.loads(Path(json_path).read_text(encoding="utf-8"))["Menu"]
+
+
+def search(json_path, name=None, category=None, min_price=None, max_price=None):
+    results = []
+    for item in load_menu(json_path):
+        price = item["Price"]
+        if name and name.lower() not in item["Item"].lower():
             continue
-        files = sorted(p.glob("*.xlsx")) if p.is_dir() else [p]
-        for f in files:
-            if f.name.startswith("~$"):  # skip Excel's temporary lock files
-                continue
-            print("wrote", convert(f))
-
-
+        if category and category.lower() != item["Category"].lower():
+            continue
+        if min_price is not None and (price is None or price < min_price):
+            continue
+        if max_price is not None and (price is None or price > max_price):
+            continue
+        results.append(item)
+    return results
 if __name__ == "__main__":
-    convert_paths(sys.argv[1:])
+    
+    for f in sys.argv[1:]:
+        print("wrote", convert(f))
