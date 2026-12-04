@@ -1,0 +1,841 @@
+{
+  "Menu": [
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Chicken 65",
+      "Price": 14,
+      "Description": "Lightly battered boneless chicken pieces sautéed with spices, typically curry leaves, ginger, garlic, and red chilies for a tangy, spicy flavor.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Chicken Tikka",
+      "Price": 15,
+      "Description": "Chicken breast meat marinated with yogurt and spices, grilled in a tandoor.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Bihari Kebab",
+      "Price": 16,
+      "Description": "Chicken thigh meat marinated with Indian spices and cooked in a tandoori oven.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Chicken Shish Kebab",
+      "Price": 16,
+      "Description": "Ground chicken mixed with egg and spices, grilled on skewers.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Chicken 65",
+      "Price": 14,
+      "Description": "Lightly battered boneless chicken meat with chef's special sauce.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Hariyali Chicken Kebab",
+      "Price": 16,
+      "Description": "Chicken thigh meat marinated in cilantro, mint, and spices, cooked in a tandoori oven.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Tandoori Chicken",
+      "Price": 14,
+      "Description": "Bone-in chicken marinated with yogurt, red chili, and spices, roasted in a tandoor.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Tangdi Kebab",
+      "Price": 16,
+      "Description": "Chicken drumsticks marinated with spices, onions, and peppers, cooked in a tandoor",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Chicken Keema Samosa",
+      "Price": 10,
+      "Description": "Crispy pastry filled with ground chicken and spices, deep-fried.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Chilli Chicken",
+      "Price": 14,
+      "Description": "Boneless chicken thigh meat stir-fried with spices, bell peppers, onions, and an Indo-Chinese sauce",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Pepper Chicken",
+      "Price": 15,
+      "Description": "Boneless chicken sautéed with black pepper and spices.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Karappodi Chicken",
+      "Price": 15,
+      "Description": "Boneless chicken cooked with chili powder and spices, South Indian-inspired.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Kodi Vepudu",
+      "Price": 14,
+      "Description": "Boneless chicken meat sautéed with Andhra-style spices.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Cilantro Chicken",
+      "Price": 14,
+      "Description": "Boneless chicken marinated with cilantro and spices, grilled or sautéed.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Chicken Appetizers",
+      "Item": "Malai Kebab",
+      "Price": 15,
+      "Description": "Chicken thigh meat marinated in Indian spices with cream, cooked in a tandoori oven.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Lamb & Goat Appetizers",
+      "Item": "Lamb Shish Kebab",
+      "Price": 18,
+      "Description": "Ground lamb mixed with spices, shaped into skewers, and grilled.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Lamb & Goat Appetizers",
+      "Item": "Mix Kebab",
+      "Price": 19,
+      "Description": "A combination platter featuring chicken and lamb kebabs.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Lamb & Goat Appetizers",
+      "Item": "Goat Sukha (Fry)",
+      "Price": 19,
+      "Description": null,
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Fish Appetizers",
+      "Item": "Apollo Fish",
+      "Price": 17,
+      "Description": "Lightly battered tilapia fillets fried and tossed with spices, curry leaves, garlic, and chilies.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Fish Appetizers",
+      "Item": "Tandoor Fish (Pomfret)",
+      "Price": 17,
+      "Description": "Whole pomfret fish marinated with spices and grilled in a tandoor.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Fish Appetizers",
+      "Item": "Chili Fish",
+      "Price": 17,
+      "Description": "Fish pieces stir-fried with spices, bell peppers, and an Indo-Chinese sauce.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Shrimp Appetizers",
+      "Item": "Tandoori Shrimp",
+      "Price": 17,
+      "Description": "Jumbo shrimp marinated with peppers, onions, and spices, cooked in a tandoor.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Shrimp Appetizers",
+      "Item": "Chili Shrimp",
+      "Price": 17,
+      "Description": "Jumbo shrimp stir-fried with spices, bell peppers, and an Indo- Chinese sauce.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Shrimp Appetizers",
+      "Item": "Pepper Shrimp",
+      "Price": 17,
+      "Description": "Jumbo shrimp sautéed with black pepper and spices.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Shrimp Appetizers",
+      "Item": "Shrimp 65",
+      "Price": 17,
+      "Description": "Lightly battered jumbo shrimp fried and tossed with spices, curry leaves, and chilies.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Non-Vegetarian Appetizers",
+      "under subcategory": "Egg Appetizers",
+      "Item": "Egg Bonda",
+      "Price": 13,
+      "Description": "Boiled eggs coated in spiced chickpea flour batter and deep-fried.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Baby Corn Appetizers",
+      "Item": "Baby Corn Manchurian",
+      "Price": 13,
+      "Description": "Baby corn tossed in Manchurian sauce with spices, a popular Indo-Chinese dish with a thick, savory coating.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Baby Corn Appetizers",
+      "Item": "Pepper Baby Corn",
+      "Price": 12,
+      "Description": "Baby corn sautéed with black pepper and spices, offering a bold, peppery flavor.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Baby Corn Appetizers",
+      "Item": "Chili Babycorn",
+      "Price": 14,
+      "Description": "Baby corn stir-fried with spices, bell peppers, and an Indo-Chinese sauce for a spicy, tangy taste.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Cauliflower (Gobi) Appetizers",
+      "Item": "Chilli Gobi",
+      "Price": 11,
+      "Description": "Lightly battered cauliflower florets stir-fried with spices, typically bell peppers and onions, in an Indo-Chinese style.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Cauliflower (Gobi) Appetizers",
+      "Item": "Gobi 65",
+      "Price": 13,
+      "Description": "Lightly battered cauliflower fried and tossed with spices, curry leaves, and chilies, inspired by the Chicken 65 preparation",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Cauliflower (Gobi) Appetizers",
+      "Item": "Gobi Manchurian",
+      "Price": 13,
+      "Description": "Cauliflower florets coated in Manchurian sauce with spices, a classic Indo-Chinese dish with a thick, tangy gravy.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Paneer (Indian Cheese) Appetizers",
+      "Item": "Chilli Paneer",
+      "Price": 13,
+      "Description": "Lightly battered Indian cheese cubes stir-fried with spices, bell peppers, and an Indo-Chinese sauce.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Paneer (Indian Cheese) Appetizers",
+      "Item": "Paneer 65",
+      "Price": 14,
+      "Description": "Lightly battered Indian cheese cubes fried and tossed with spices, similar to Chicken 65 but vegetarian.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Paneer (Indian Cheese) Appetizers",
+      "Item": "Paneer Pakoda",
+      "Price": 14,
+      "Description": "Indian cheese cubes coated in a spiced chickpea flour batter and deep-fried for a crispy exterior.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Vegetarian Appetizers",
+      "under subcategory": "Paneer (Indian Cheese) Appetizers",
+      "Item": "Paneer Manchurian",
+      "Price": 14,
+      "Description": "Indian cheese cubes tossed in Manchurian sauce with spices, offering a rich, savory Indo-Chinese flavor.",
+      "upsell_prompt": "Would you like to add one of our Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Chicken Entrees",
+      "Item": "Butter Chicken",
+      "Price": 15,
+      "Description": "Chicken white meat cooked with coconut milk and Indian spices, a spicy South Indian dish with bold flavors.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Chicken Entrees",
+      "Item": "Chicken Chettinad",
+      "Price": 15,
+      "Description": "Chicken white meat cooked with coconut milk and Indian spices, a spicy South Indian dish with bold flavors.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Chicken Entrees",
+      "Item": "Chicken Jalfrezi",
+      "Price": 15,
+      "Description": "Chicken white meat cooked with green peppers, chopped onion, tomato, and Indian spices, a vibrant stir-fry.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Chicken Entrees",
+      "Item": "Chicken Kurma",
+      "Price": 15,
+      "Description": "Chicken white meat cooked with onion, cashew paste, and Indian spices, creamy and mildly spiced.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Chicken Entrees",
+      "Item": "Chicken Vindaloo",
+      "Price": 15,
+      "Description": "Chicken white meat and potato cooked with Indian spices and a little vinegar, a tangy and spicy Goan dish.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Chicken Entrees",
+      "Item": "Chicken Tikka Masala",
+      "Price": 15,
+      "Description": "Chicken white meat cooked with cream, tomato, onion, and Indian spices, a popular creamy curry.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Lamb Entrees",
+      "Item": "Kadai Chicken",
+      "Price": 15,
+      "Description": "Chicken thigh meat cooked with onion, tomato, and spices, a semi-dry dish with a smoky kadai flavor.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Lamb Entrees",
+      "Item": "Kadai Lamb",
+      "Price": 18,
+      "Description": "Boneless lamb chunks cooked with onion, tomato, and spices, a flavorful kadai preparation.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Lamb Entrees",
+      "Item": "Lamb Chettinad",
+      "Price": 18,
+      "Description": "Boneless lamb meat cooked with coconut milk and Indian spices, spicy and aromatic",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Lamb Entrees",
+      "Item": "Lamb Vindaloo",
+      "Price": 18,
+      "Description": "Boneless lamb meat and potato cooked with Indian spices and a little vinegar, a fiery Goan curry.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Goat Entrees",
+      "Item": "Goat Tikka Masala",
+      "Price": 18,
+      "Description": "Bone-in goat meat cooked with tomato, onion, and Indian spices, a hearty curry.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Goat Entrees",
+      "Item": "Goat Vindaloo",
+      "Price": 18,
+      "Description": "Bone-in goat meat and potato cooked with Indian spices and a little vinegar, spicy and tangy",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Goat Entrees",
+      "Item": "Saag Goat",
+      "Price": 18,
+      "Description": "Bone-in goat meat cooked with spinach, cream, and Indian spices, a rich green curry.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Shrimp Entrees",
+      "Item": "Shrimp Saag",
+      "Price": 18,
+      "Description": "Shrimp cooked with spinach, cream, and Indian spices, a creamy green curry.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Shrimp Entrees",
+      "Item": "Shrimp Tikka Masala",
+      "Price": 18,
+      "Description": "Shrimp cooked with cream, tomato, onion, and Indian spices, a rich curry.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Shrimp Entrees",
+      "Item": "Shrimp Vindaloo",
+      "Price": 18,
+      "Description": "Shrimp and potato cooked with Indian spices and a little vinegar, a spicy Goan dish.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Fish Entrees",
+      "Item": "Fish Fry",
+      "Price": 15,
+      "Description": "Tilapia fillets marinated with Indian spices, sautéed, and fried for a crispy exterior.",
+      "upsell_prompt": "Would you like to add one of our Non-Vegetarian Entrées to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Fish Entrees",
+      "Item": "Fish Curry",
+      "Price": 17,
+      "Description": "Fish (likely tilapia) cooked with onion, tomato, and Indian spices, a Hyderabadi-style curry.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Egg Entrees",
+      "Item": "Egg Burji",
+      "Price": 16,
+      "Description": "Scrambled eggs cooked with onion, tomato, and Indian spices, a Hyderabadi-style stir-fry.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Non-Vegetarian Entrées",
+      "under subcategory": "Egg Entrees",
+      "Item": "Egg Masala",
+      "Price": 16,
+      "Description": "Boiled eggs cooked in a spiced onion-tomato gravy with Indian spices, a flavorful Hyderabadi dish.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Potato-Based Entrees",
+      "Item": "Aloo Baingan",
+      "Price": 14,
+      "Description": "Eggplant, potato, onion, tomato, and spices, a flavorful dry curry.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Potato-Based Entrees",
+      "Item": "Aloo Gobi ",
+      "Price": 14,
+      "Description": "Cauliflower, potato, onion, tomato, and spices, likely with a light gravy compared to the dry version.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Potato-Based Entrees",
+      "Item": "Aloo Mutter",
+      "Price": 14,
+      "Description": "Green peas, potato chunks, onion, and spices, a simple and hearty dish.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Eggplant & Okra Entrees",
+      "Item": "Bagara Baingan",
+      "Price": 15,
+      "Description": "Eggplant cooked with tamarind paste, peanuts, sesame seed paste, and spices, a tangy Hyderabadi specialty.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Eggplant & Okra Entrees",
+      "Item": "Bhindi Masala",
+      "Price": 15,
+      "Description": "Okra, onion, tomato, and spices, a semi-dry stir-fry with a savory flavor.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Lentil  Entrees",
+      "Item": "Dal Makhani",
+      "Price": 15,
+      "Description": "Brown lentils, fresh herbs, spices, sautéed in butter and a little cream, a rich and creamy dish.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Lentil  Entrees",
+      "Item": "Dal Tadka",
+      "Price": 15,
+      "Description": "Yellow lentils, onion, and spices, tempered with a spiced oil toppin",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Paneer Entrees",
+      "Item": "Mutter Paneer",
+      "Price": 15,
+      "Description": "Indian cheese and green peas cooked with onion, tomato, and spices, a creamy and mild curry. (Description inferred from standard preparation.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Paneer Entrees",
+      "Item": "Paneer Butter Masala",
+      "Price": 15,
+      "Description": "Indian cheese cooked with butter, cream, tomato, onion, and spices, a rich and popular dish.",
+      "upsell_prompt": "Would you like to add garlic naan, butter naan, or tandoori roti?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": null,
+      "under subcategory": "Flatbreads",
+      "Item": "Nan",
+      "Price": 3,
+      "Description": "Soft, leavened bread baked in a tandoor, a classic Indian staple",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": null,
+      "under subcategory": "Flatbreads",
+      "Item": "Butter Nan",
+      "Price": 4,
+      "Description": "Nan brushed with butter for a rich, glossy finish.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": null,
+      "under subcategory": "Flatbreads",
+      "Item": "Garlic Nan",
+      "Price": 4,
+      "Description": "Nan topped with minced garlic and herbs, baked in a tandoor.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": null,
+      "under subcategory": "Flatbreads",
+      "Item": "Chilli Nan",
+      "Price": 4,
+      "Description": "Nan spiced with green chilies for a fiery twist.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": null,
+      "under subcategory": "Flatbreads",
+      "Item": "Chilli Garlic Nan",
+      "Price": 4,
+      "Description": "Nan flavored with both chilies and garlic, combining heat and aroma.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": null,
+      "under subcategory": "Flatbreads",
+      "Item": "Tandoori Roti",
+      "Price": 4,
+      "Description": "Unleavened whole wheat bread cooked in a tandoor, slightly chewy and smoky.",
+      "upsell_prompt": "Would you like to pair it with one of our Veg or Non-Veg Entrées?"
+    },
+    {
+      "Category": "Entrees &  Breads",
+      "Sub category": null,
+      "under subcategory": "Flatbreads",
+      "Item": "Lachcha Paratha",
+      "Price": 5,
+      "Description": "Layered whole wheat flatbread, pan-fried for a flaky, crispy texture.",
+      "upsell_prompt": "Would you like to pair it with one of our Veg or Non-Veg Entrées?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Non-Vegetarian",
+      "under subcategory": "Chicken Biryanis",
+      "Item": "Chicken Dum Biryani",
+      "Price": 16,
+      "Description": "Chicken drumsticks/thighs with bone, layered with extra long biryani rice, yogurt, and spices, slow-cooked in the Dum style for rich flavor.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Non-Vegetarian",
+      "under subcategory": "Chicken Biryanis",
+      "Item": "Hyderabad Special Chicken Biryani",
+      "Price": 17,
+      "Description": "Boneless chicken meat, extra long biryani rice, yogurt, and spices, likely a special preparation with a unique twist.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Non-Vegetarian",
+      "under subcategory": "Lamb & Goat Biryanis",
+      "Item": "Lamb Biryani",
+      "Price": 18,
+      "Description": "Boneless lamb meat, extra long biryani rice, yogurt, and spices, slow-cooked for a tender, aromatic dish.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Non-Vegetarian",
+      "under subcategory": "Lamb & Goat Biryanis",
+      "Item": "Lamb Keema Biryani",
+      "Price": 18,
+      "Description": "Ground lamb (keema), extra long biryani rice, yogurt, and spices, offering a rich, minced meat texture. (Description inferred from standard keema biryani.)",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Non-Vegetarian",
+      "under subcategory": "Lamb & Goat Biryanis",
+      "Item": "Goat Biryani",
+      "Price": 19,
+      "Description": "Bone-in goat meat, extra long biryani rice, yogurt, and spices, slow-cooked for a robust, flavorful biryani.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Non-Vegetarian",
+      "under subcategory": "Egg Biryani",
+      "Item": "Egg Biryani",
+      "Price": 18,
+      "Description": "Boiled and sautéed eggs, extra long biryani rice, yogurt, and spices, layered for a hearty vegetarian-friendly option.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Vegetarian",
+      "under subcategory": "Vegetarian Biryanis",
+      "Item": "Veg Biryani",
+      "Price": 15,
+      "Description": "Carrots, green peas, beans, potatoes, extra long biryani rice, yogurt, and spices, a colorful and flavorful vegetable medley.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Vegetarian",
+      "under subcategory": "Vegetarian Biryanis",
+      "Item": "Paneer Biryani",
+      "Price": 17,
+      "Description": "Indian cheese (paneer cubes), extra long biryani rice, yogurt, and spices, offering a creamy, spiced bite.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Vegetarian",
+      "under subcategory": "Vegetarian Biryanis",
+      "Item": "Kofta Veg Biryani",
+      "Price": 17,
+      "Description": "Vegetable koftas (spiced veggie balls), extra long biryani rice, yogurt, and spices, a unique vegetarian twist. (Description inferred from standard kofta biryani.)",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Non-Vegetarian",
+      "under subcategory": "  Signature Thalis",
+      "Item": "Traditional Indian Non-Vegetarian Thali",
+      "Price": 25,
+      "Description": null,
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Biryanis &  Signature Thalis",
+      "Sub category": "Vegetarian",
+      "under subcategory": "  Signature Thalis",
+      "Item": "Traditional Indian Vegetarian Thali",
+      "Price": 20,
+      "Description": null,
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Beverages (Drinks)",
+      "under subcategory": "Soft Drinks, Sodas & Water",
+      "Item": "Soda/Soft Drinks",
+      "Price": 2,
+      "Description": "Classic carbonated beverages, options include Coke, Pepsi, or Sprite. (Combined as one item based on listing.)",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Beverages (Drinks)",
+      "under subcategory": "Soft Drinks, Sodas & Water",
+      "Item": "Sparkling Water",
+      "Price": 4,
+      "Description": "Carbonated water, plain and crisp.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Beverages (Drinks)",
+      "under subcategory": "Soft Drinks, Sodas & Water",
+      "Item": "Water",
+      "Price": 1,
+      "Description": "Plain, still water, likely bottled.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Beverages (Drinks)",
+      "under subcategory": "Lassi & Coffee",
+      "Item": "Mango Lassi",
+      "Price": 4,
+      "Description": "A yogurt-based drink blended with mango puree, sweet and refreshing.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Beverages (Drinks)",
+      "under subcategory": "Lassi & Coffee",
+      "Item": "Salt Lassi",
+      "Price": 4,
+      "Description": "A savory yogurt-based drink with salt and mild spices, cooling and tangy.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Beverages (Drinks)",
+      "under subcategory": "Lassi & Coffee",
+      "Item": "Indian Coffee",
+      "Price": 4,
+      "Description": "South Indian-style filter coffee, strong and served with frothy milk.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Deserts",
+      "Sub category": null,
+      "under subcategory": "Indian Sweets & Pies",
+      "Item": "Double Ka Meetha",
+      "Price": 6,
+      "Description": "A Hyderabadi bread pudding made with fried bread, soaked in sweetened milk, and garnished with nuts.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Deserts",
+      "Sub category": null,
+      "under subcategory": "Indian Sweets & Pies",
+      "Item": "Gulab Jamun",
+      "Price": 5,
+      "Description": "Soft, deep-fried dough balls soaked in rose-flavored sugar syrup, a classic Indian sweet.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Deserts",
+      "Sub category": null,
+      "under subcategory": "Indian Sweets & Pies",
+      "Item": "Rasmalai",
+      "Price": 5,
+      "Description": "Spongy paneer dumplings soaked in sweetened, thickened milk flavored with cardamom and saffron.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    },
+    {
+      "Category": "Deserts",
+      "Sub category": null,
+      "under subcategory": "Indian Sweets & Pies",
+      "Item": "Mango Pie",
+      "Price": 8,
+      "Description": "A dessert pie with a mango-flavored filling, likely creamy or custard-based, served in a pastry crust.",
+      "upsell_prompt": "Would you like to add a Veg or Non-Veg Appetizer to complete your meal?"
+    }
+  ]
+}

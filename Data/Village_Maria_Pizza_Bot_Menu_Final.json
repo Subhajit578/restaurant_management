@@ -1,0 +1,377 @@
+{
+  "Menu": [
+    {
+      "Category": "Pizza",
+      "Item": "Cheese Pizza",
+      "Size/Option": "Large",
+      "Price": 15.95,
+      "Description": "Traditional hand-tossed NY-style pie with classic tomato sauce and melted shredded mozzarella.",
+      "Upsell Prompt": "Would you like to add garlic knots, extra toppings (like pepperoni or mushrooms), or a 2-liter soda to complete your meal?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Extra Cheese Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Our classic cheese pie loaded with an extra layer of premium melted mozzarella cheese.",
+      "Upsell Prompt": "How about adding an order of mozzarella sticks or buffalo wings to go with that extra cheesy pie?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Onion Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Classic NY-style cheese pie topped with freshly sliced sweet onions.",
+      "Upsell Prompt": "Would you like to make it a pepperoni & onion pie, or add an order of garlic knots on the side?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Garlic Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Hand-tossed pie topped with aromatic minced garlic, mozzarella, and savory tomato sauce.",
+      "Upsell Prompt": "Great choice! Would you like to add extra mozzarella or pair it with a fresh Caesar salad?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Peppers Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Classic cheese pie layered with freshly sliced sweet bell peppers.",
+      "Upsell Prompt": "Would you like to add Italian sausage to turn this into a sausage & pepper pie?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Mushroom Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Hand-tossed pizza topped with sliced savory mushrooms and melted mozzarella.",
+      "Upsell Prompt": "Mushroom pairs great with extra cheese or fresh garlic—would you like to add either, or grab a 2-liter soda?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Pepperoni Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Our top seller—loaded with savory, crisp-edged pepperoni slices over melted mozzarella.",
+      "Upsell Prompt": "Would you like to add extra pepperoni, garlic knots, or a 2-liter Coke to complete the order?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Sausage Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Classic pie topped with seasoned Italian sausage crumbles and mozzarella cheese.",
+      "Upsell Prompt": "Would you like to add peppers or onions for a classic Italian combination, or add a side of wings?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Anchovy Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Traditional Italian pie topped with savory, salty anchovies over tomato sauce and cheese.",
+      "Upsell Prompt": "Would you like to add black olives or fresh garlic to enhance the savory Mediterranean flavor?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Clam Sauce Pie",
+      "Size/Option": "Large",
+      "Price": 21.95,
+      "Description": "Specialty seafood pie with tender chopped clams in a seasoned garlic herb white clam sauce.",
+      "Upsell Prompt": "Would you like to add extra garlic or an order of toasted garlic bread to catch every drop of sauce?"
+    },
+    {
+      "Category": "Pizza",
+      "Item": "Roasted Peppers Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Topped with tender, sweet fire-roasted red peppers and mozzarella cheese.",
+      "Upsell Prompt": "Would you like to add sausage, grilled chicken, or fresh garlic on top?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "White Pie",
+      "Size/Option": "Large",
+      "Price": 19.95,
+      "Description": "Creamy combination of seasoned ricotta, melted mozzarella, garlic, and grated Romano (no tomato sauce).",
+      "Upsell Prompt": "Our white pie goes amazing with spinach or broccoli—would you like to add a topping or an order of garlic knots?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Baked Ziti Pie",
+      "Size/Option": "Large",
+      "Price": 20.95,
+      "Description": "Hearty pie loaded with penne pasta, savory marinara, creamy ricotta, and melted mozzarella.",
+      "Upsell Prompt": "Would you like to add meatballs on top or grab a 2-liter soda for the table?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Salad Pie",
+      "Size/Option": "Large",
+      "Price": 19.95,
+      "Description": "Crisp lettuce, tomatoes, cucumbers, and red onions over a lightly baked cheese crust with Italian dressing.",
+      "Upsell Prompt": "Would you like to add grilled chicken ($4.00) or extra mozzarella cheese on top?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Grilled Chicken Pizza",
+      "Size/Option": "Large",
+      "Price": 22.95,
+      "Description": "Topped with juicy marinated grilled chicken breast pieces and melted mozzarella.",
+      "Upsell Prompt": "Would you like to add roasted peppers or broccoli to complete the pie, or add an order of wings?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Caesar Salad Pie",
+      "Size/Option": "Large",
+      "Price": 22.95,
+      "Description": "Crisp romaine lettuce, grated parmesan, and creamy Caesar dressing over a warm baked pizza crust.",
+      "Upsell Prompt": "Would you like to add tender grilled chicken ($4.00) on top for extra protein?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Fried Eggplant Pizza",
+      "Size/Option": "Large",
+      "Price": 22.95,
+      "Description": "Crispy breaded eggplant slices over savory marinara sauce and melted mozzarella cheese.",
+      "Upsell Prompt": "Would you like to add dollops of ricotta cheese to make it an Eggplant Rollatini style pie?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Margarita Pizza",
+      "Size/Option": "Large",
+      "Price": 18.95,
+      "Description": "Classic Italian style pie with crushed plum tomatoes, fresh mozzarella, and fragrant fresh basil.",
+      "Upsell Prompt": "Would you like to add pepperoni or extra fresh mozzarella, or add a fresh side salad?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Grandma Pie",
+      "Size/Option": "Large",
+      "Price": 22.0,
+      "Description": "Thin-crust pan pizza layered with fresh mozzarella, crushed San Marzano tomatoes, fresh basil, and garlic.",
+      "Upsell Prompt": "Would you like to make it a Vodka Grandma pie or add garlic knots and a 2-liter soda?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Vodka Sauce Pie",
+      "Size/Option": "Large",
+      "Price": 20.95,
+      "Description": "Rich and creamy homemade pink vodka sauce layered with melted mozzarella on a hand-tossed crust.",
+      "Upsell Prompt": "Would you like to add grilled chicken, crispy chicken, or fresh mozzarella to your vodka pie?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Vegetable Pizza",
+      "Size/Option": "Large",
+      "Price": 23.95,
+      "Description": "Loaded with fresh broccoli, spinach, mushrooms, peppers, and onions over mozzarella and tomato sauce.",
+      "Upsell Prompt": "Would you like to upgrade to our 12\" Gluten-Free Cauliflower crust or add a side salad?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Lasagna Pie",
+      "Size/Option": "Large",
+      "Price": 23.95,
+      "Description": "Savory ground beef, creamy ricotta cheese, rich marinara sauce, and melted mozzarella.",
+      "Upsell Prompt": "Would you like to add extra cheese or an order of garlic knots to complement this hearty pie?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Fried Calamari Pizza",
+      "Size/Option": "Large",
+      "Price": 23.95,
+      "Description": "Crispy tender golden fried calamari served over a savory marinara base with mozzarella.",
+      "Upsell Prompt": "Would you like a side of spicy marinara sauce or an order of mozzarella sticks?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Buffalo Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Crispy chicken pieces tossed in spicy Buffalo sauce, topped with melted mozzarella and blue cheese drizzle.",
+      "Upsell Prompt": "Would you like extra ranch/blue cheese dressing on the side or a 2-liter soda to cool down the heat?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Chicken Fra Diavolo Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Tender chicken breast sauteed in a spicy, fiery marinara sauce over melted mozzarella.",
+      "Upsell Prompt": "Would you like an order of garlic knots or a cold 2-liter beverage with this spicy favorite?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Chicken & Broccoli in Cream Sauce Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Tender chicken breast and fresh broccoli florets tossed in a rich, creamy Alfredo sauce.",
+      "Upsell Prompt": "Would you like to add bacon crumbles or extra parmesan cheese on top?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Sausage & Broccoli Rabe Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Italian sausage crumbles paired with sauteed broccoli rabe, garlic, and melted mozzarella.",
+      "Upsell Prompt": "Would you like to add fresh mozzarella or red pepper flakes on the side?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Meat Supreme Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "The ultimate meat lover's pie—packed with pepperoni, Italian sausage, meatballs, and savory bacon.",
+      "Upsell Prompt": "Would you like to make it an all-around supreme with onions and peppers, or add a 2-liter soda?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "BBQ Chicken Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Crispy fried chicken tossed in sweet and tangy BBQ sauce, layered with mozzarella cheese.",
+      "Upsell Prompt": "Would you like to add bacon or red onions to enhance the BBQ flavor profile?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Hawaiian Pizza",
+      "Size/Option": "Large",
+      "Price": 22.95,
+      "Description": "Sweet pineapple tidbits and savory ham layered over traditional tomato sauce and melted mozzarella.",
+      "Upsell Prompt": "Would you like to add bacon or jalapenos for a sweet and spicy kick?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Philly Cheesesteak Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Shredded steak, sauteed peppers, onions, and melted American & mozzarella cheeses.",
+      "Upsell Prompt": "Would you like extra cheese or an order of french fries on the side?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Fried Chicken Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Crispy golden fried chicken cutlet pieces topped with tomato sauce and melted mozzarella.",
+      "Upsell Prompt": "Would you like to add bacon or drizzled ranch dressing over top?"
+    },
+    {
+      "Category": "Specialty Pizza",
+      "Item": "Chicken Francaise Pizza",
+      "Size/Option": "Large",
+      "Price": 24.95,
+      "Description": "Egg-battered tender chicken breast sauteed in a lemon butter white wine sauce with melted mozzarella.",
+      "Upsell Prompt": "Would you like to add extra sauce or garlic bread on the side?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Plain Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 8.95,
+      "Description": "Individual 12-inch personal cheese pizza with mozzarella and rich tomato sauce.",
+      "Upsell Prompt": "Would you like to add pepperoni, sausage, or convert the crust to Gluten-Free Cauliflower ($5.00)?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Margherita Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 10.95,
+      "Description": "Individual 12-inch pie topped with plum tomato sauce, fresh mozzarella, and fresh basil.",
+      "Upsell Prompt": "Would you like to try it on a Gluten-Free Cauliflower crust ($5.00) or add a side salad?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Vegetarian Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 12.95,
+      "Description": "Individual 12-inch pie with broccoli, spinach, mushrooms, peppers, and onions.",
+      "Upsell Prompt": "Would you like to substitute for a Gluten-Free Cauliflower crust ($5.00)?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Insalata Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 10.95,
+      "Description": "Individual 12-inch thin crust topped with fresh dressed mixed salad greens and tomatoes.",
+      "Upsell Prompt": "Would you like to add grilled chicken ($4.00) for a full protein-packed meal?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "White Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 10.95,
+      "Description": "Individual 12-inch garlic white pie with ricotta and melted mozzarella.",
+      "Upsell Prompt": "Would you like to add spinach or broccoli to your personal white pie?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Vodka Sauce Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 11.95,
+      "Description": "Individual 12-inch pie featuring smooth pink vodka sauce and mozzarella.",
+      "Upsell Prompt": "Would you like to add grilled chicken ($4.00) or fresh mozzarella?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Buffalo Chicken Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 14.95,
+      "Description": "Individual 12-inch personal pie topped with spicy Buffalo chicken and mozzarella.",
+      "Upsell Prompt": "Would you like extra blue cheese/ranch dressing or a cold canned beverage?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Chicken & Broccoli Alfredo Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 14.95,
+      "Description": "Individual 12-inch pie with tender chicken, broccoli, and creamy Alfredo sauce.",
+      "Upsell Prompt": "Would you like extra grated cheese or garlic knots on the side?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Shrimp, Peppers, Onions & Tomatoes Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": 14.95,
+      "Description": "Individual 12-inch specialty personal pie with sauteed shrimp, bell peppers, onions, and tomatoes in cream sauce.",
+      "Upsell Prompt": "Would you like to add extra garlic or a side beverage?"
+    },
+    {
+      "Category": "Personal Pizza",
+      "Item": "Create Your Own Personal Pizza",
+      "Size/Option": "12\"",
+      "Price": null,
+      "Description": "Build your custom 12-inch personal pie with choice of toppings (Half $2.00 / Whole $2.95).",
+      "Upsell Prompt": "Which toppings would you like to add? We have pepperoni, sausage, onions, mushrooms, fresh garlic, anchovies, black olives, meatballs, ham, or roasted peppers!"
+    },
+    {
+      "Category": "Pizza Options",
+      "Item": "Gluten-Free Cauliflower Crust",
+      "Size/Option": "12\" crust",
+      "Price": 5.0,
+      "Description": "Gluten-free 12-inch cauliflower crust substitute for any personal pizza.",
+      "Upsell Prompt": "Would you like to apply this gluten-free crust to any of our 12-inch personal pizzas today?"
+    },
+    {
+      "Category": "Pizza Options",
+      "Item": "Grilled Chicken Add-On",
+      "Size/Option": "Add-on",
+      "Price": 4.0,
+      "Description": "Add tender marinated grilled chicken breast to any salad, specialty pizza, or personal pie.",
+      "Upsell Prompt": "Would you like to add grilled chicken to your salad pie or personal pizza?"
+    }
+  ],
+  "Bot Notes": {
+    "Restaurant": "Village Maria Pizzeria",
+    "Address": "81 S Main St, Marlboro, NJ 07746",
+    "Phone": "(732) 577-1677",
+    "Website": "www.villagemarianj.com",
+    "Ordering": "Pick Up, Delivery, or Eat-In",
+    "Delivery Minimum": "$10 minimum",
+    "Taxes": "Taxes not included",
+    "Price Disclaimer": "Prices subject to change without notice",
+    "Crust Substitution": "Substitute any 12-inch crust for gluten-free cauliflower crust for $5",
+    "Pizza Toppings": "Half topping $2.00; Whole topping $2.95",
+    "Listed Personal Pizza Toppings": "Pepperoni, Sausage, Onion, Mushrooms, Fresh Garlic, Anchovies, Black Olives, Meatballs, Ham, Roasted Peppers"
+  }
+}

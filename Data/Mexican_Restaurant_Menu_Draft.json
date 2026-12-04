@@ -1,0 +1,481 @@
+{
+  "Menu": [
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Dips & Snacks",
+      "Item": "Chips & Salsa",
+      "Price": 5,
+      "Description": "House-fried tortilla chips served with roasted tomato salsa.",
+      "upsell_prompt": "Would you like to add guacamole or queso?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Dips & Snacks",
+      "Item": "Guacamole & Chips",
+      "Price": 10,
+      "Description": "Fresh avocado, lime, cilantro, tomato, onion, and tortilla chips.",
+      "upsell_prompt": "Would you like to add chips and salsa for the table?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Dips & Snacks",
+      "Item": "Queso Fundido",
+      "Price": 11,
+      "Description": "Melted cheese with poblano peppers and chorizo, served with warm tortillas.",
+      "upsell_prompt": "Would you like to add guacamole or salsa?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Dips & Snacks",
+      "Item": "Street Corn",
+      "Price": 8,
+      "Description": "Grilled corn topped with cotija, chile-lime seasoning, cilantro, and crema.",
+      "upsell_prompt": "Would you like to add a taco platter?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Nachos",
+      "Item": "Classic Nachos",
+      "Price": 12,
+      "Description": "Crisp tortilla chips, queso, black beans, pico de gallo, jalapeños, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add chicken, steak, or carnitas?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Nachos",
+      "Item": "Loaded Nachos",
+      "Price": 15,
+      "Description": "Classic nachos topped with your choice of grilled chicken, steak, or carnitas.",
+      "upsell_prompt": "Would you like to add a side of queso or a margarita?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Small Plates",
+      "Item": "Chicken Taquitos",
+      "Price": 11,
+      "Description": "Four crisp rolled corn tortillas filled with seasoned chicken, served with guacamole and crema.",
+      "upsell_prompt": "Would you like to add a side salad or street corn?"
+    },
+    {
+      "Category": "Appetizers",
+      "Sub category": "Shareables",
+      "under subcategory": "Small Plates",
+      "Item": "Shrimp Ceviche",
+      "Price": 14,
+      "Description": "Citrus-marinated shrimp with cucumber, tomato, red onion, cilantro, and avocado.",
+      "upsell_prompt": "Would you like to add chips and salsa?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Street Tacos",
+      "under subcategory": "Beef Tacos",
+      "Item": "Carne Asada Tacos",
+      "Price": 14,
+      "Description": "Three corn tortillas with grilled steak, onion, cilantro, salsa verde, and lime.",
+      "upsell_prompt": "Would you like to add Mexican rice and beans?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Street Tacos",
+      "under subcategory": "Pork Tacos",
+      "Item": "Al Pastor Tacos",
+      "Price": 13,
+      "Description": "Three corn tortillas with marinated pork, pineapple, onion, cilantro, and salsa roja.",
+      "upsell_prompt": "Would you like to add Mexican rice and beans?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Street Tacos",
+      "under subcategory": "Pork Tacos",
+      "Item": "Carnitas Tacos",
+      "Price": 13,
+      "Description": "Three corn tortillas with slow-braised pork, onion, cilantro, salsa verde, and lime.",
+      "upsell_prompt": "Would you like to add Mexican rice and beans?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Street Tacos",
+      "under subcategory": "Chicken Tacos",
+      "Item": "Pollo Asado Tacos",
+      "Price": 13,
+      "Description": "Three corn tortillas with citrus-marinated grilled chicken, onion, cilantro, and salsa roja.",
+      "upsell_prompt": "Would you like to add Mexican rice and beans?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Street Tacos",
+      "under subcategory": "Seafood Tacos",
+      "Item": "Baja Fish Tacos",
+      "Price": 15,
+      "Description": "Three beer-battered fish tacos with cabbage, pico de gallo, chipotle crema, and lime.",
+      "upsell_prompt": "Would you like to add street corn or a side of rice?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Street Tacos",
+      "under subcategory": "Seafood Tacos",
+      "Item": "Chili-Lime Shrimp Tacos",
+      "Price": 16,
+      "Description": "Three grilled shrimp tacos with cabbage, avocado, pico de gallo, and chipotle crema.",
+      "upsell_prompt": "Would you like to add street corn or a side of rice?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Vegetarian Tacos",
+      "under subcategory": "Vegetarian Tacos",
+      "Item": "Mushroom & Poblano Tacos",
+      "Price": 12,
+      "Description": "Three corn tortillas with sautéed mushrooms, poblano peppers, black beans, cotija, and salsa verde.",
+      "upsell_prompt": "Would you like to add guacamole or street corn?"
+    },
+    {
+      "Category": "Tacos",
+      "Sub category": "Vegetarian Tacos",
+      "under subcategory": "Vegetarian Tacos",
+      "Item": "Crispy Cauliflower Tacos",
+      "Price": 12,
+      "Description": "Three corn tortillas with crispy cauliflower, cabbage, pico de gallo, avocado crema, and lime.",
+      "upsell_prompt": "Would you like to add Mexican rice and beans?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Burritos",
+      "under subcategory": "Burritos",
+      "Item": "Build-Your-Own Burrito",
+      "Price": 14,
+      "Description": "Large flour tortilla with rice, beans, cheese, pico de gallo, lettuce, crema, and your choice of protein.",
+      "upsell_prompt": "Would you like to make it wet with enchilada sauce and queso?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Burritos",
+      "under subcategory": "Burritos",
+      "Item": "California Burrito",
+      "Price": 16,
+      "Description": "Carne asada, fries, cheese, pico de gallo, guacamole, and crema in a large flour tortilla.",
+      "upsell_prompt": "Would you like to add chips and salsa or a drink?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Bowls",
+      "under subcategory": "Bowls",
+      "Item": "Fajita Bowl",
+      "Price": 15,
+      "Description": "Mexican rice, black beans, peppers, onions, pico de gallo, guacamole, crema, and your choice of protein.",
+      "upsell_prompt": "Would you like to add queso or extra guacamole?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Quesadillas",
+      "under subcategory": "Quesadillas",
+      "Item": "Cheese Quesadilla",
+      "Price": 10,
+      "Description": "Flour tortilla filled with melted cheese, served with pico de gallo, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add chicken, steak, carnitas, or vegetables?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Quesadillas",
+      "under subcategory": "Quesadillas",
+      "Item": "Chicken Quesadilla",
+      "Price": 13,
+      "Description": "Grilled chicken and melted cheese in a toasted flour tortilla, served with pico de gallo, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add rice and beans?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Quesadillas",
+      "under subcategory": "Quesadillas",
+      "Item": "Steak Quesadilla",
+      "Price": 15,
+      "Description": "Grilled steak and melted cheese in a toasted flour tortilla, served with pico de gallo, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add rice and beans?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Enchiladas",
+      "under subcategory": "Enchiladas",
+      "Item": "Chicken Enchiladas",
+      "Price": 15,
+      "Description": "Three corn tortillas filled with chicken, topped with red or green enchilada sauce, cheese, crema, rice, and beans.",
+      "upsell_prompt": "Would you like to add guacamole or queso?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Enchiladas",
+      "under subcategory": "Enchiladas",
+      "Item": "Cheese Enchiladas",
+      "Price": 13,
+      "Description": "Three corn tortillas filled with cheese and topped with red or green enchilada sauce, rice, and beans.",
+      "upsell_prompt": "Would you like to add guacamole or queso?"
+    },
+    {
+      "Category": "Entrees & Bowls",
+      "Sub category": "Enchiladas",
+      "under subcategory": "Enchiladas",
+      "Item": "Mole Enchiladas",
+      "Price": 16,
+      "Description": "Three chicken enchiladas in a rich mole sauce, served with rice and beans.",
+      "upsell_prompt": "Would you like to add a side of street corn?"
+    },
+    {
+      "Category": "Fajitas",
+      "Sub category": "Fajitas",
+      "under subcategory": "Chicken Fajitas",
+      "Item": "Chicken Fajitas",
+      "Price": 17,
+      "Description": "Sizzling grilled chicken with peppers and onions, served with tortillas, rice, beans, pico de gallo, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add queso or extra tortillas?"
+    },
+    {
+      "Category": "Fajitas",
+      "Sub category": "Fajitas",
+      "under subcategory": "Steak Fajitas",
+      "Item": "Steak Fajitas",
+      "Price": 19,
+      "Description": "Sizzling grilled steak with peppers and onions, served with tortillas, rice, beans, pico de gallo, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add queso or extra tortillas?"
+    },
+    {
+      "Category": "Fajitas",
+      "Sub category": "Fajitas",
+      "under subcategory": "Seafood Fajitas",
+      "Item": "Shrimp Fajitas",
+      "Price": 20,
+      "Description": "Sizzling grilled shrimp with peppers and onions, served with tortillas, rice, beans, pico de gallo, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add queso or extra tortillas?"
+    },
+    {
+      "Category": "Fajitas",
+      "Sub category": "Fajitas",
+      "under subcategory": "Combination Fajitas",
+      "Item": "Fajitas for Two",
+      "Price": 34,
+      "Description": "A shareable skillet of chicken, steak, and shrimp with peppers and onions; served with tortillas and sides.",
+      "upsell_prompt": "Would you like to add a pitcher of margaritas?"
+    },
+    {
+      "Category": "House Specials",
+      "Sub category": "Traditional Plates",
+      "under subcategory": "Traditional Plates",
+      "Item": "Chiles Rellenos",
+      "Price": 16,
+      "Description": "Two roasted poblano peppers stuffed with cheese, topped with ranchero sauce, and served with rice and beans.",
+      "upsell_prompt": "Would you like to add guacamole or a margarita?"
+    },
+    {
+      "Category": "House Specials",
+      "Sub category": "Traditional Plates",
+      "under subcategory": "Traditional Plates",
+      "Item": "Carnitas Plate",
+      "Price": 17,
+      "Description": "Slow-braised pork served with rice, beans, tortillas, onion, cilantro, salsa, and lime.",
+      "upsell_prompt": "Would you like to add street corn or queso?"
+    },
+    {
+      "Category": "House Specials",
+      "Sub category": "Traditional Plates",
+      "under subcategory": "Traditional Plates",
+      "Item": "Carne Asada Plate",
+      "Price": 20,
+      "Description": "Grilled steak served with rice, beans, grilled onions, tortillas, guacamole, and salsa.",
+      "upsell_prompt": "Would you like to add a shrimp skewer or street corn?"
+    },
+    {
+      "Category": "House Specials",
+      "Sub category": "Traditional Plates",
+      "under subcategory": "Traditional Plates",
+      "Item": "Birria Plate",
+      "Price": 18,
+      "Description": "Slow-braised beef birria served with rice, beans, tortillas, onion, cilantro, lime, and consommé.",
+      "upsell_prompt": "Would you like to add two birria tacos?"
+    },
+    {
+      "Category": "House Specials",
+      "Sub category": "Traditional Plates",
+      "under subcategory": "Traditional Plates",
+      "Item": "Birria Quesatacos",
+      "Price": 16,
+      "Description": "Three crisp corn tortillas filled with birria and melted cheese, served with consommé for dipping.",
+      "upsell_prompt": "Would you like to add rice and beans?"
+    },
+    {
+      "Category": "Vegetarian",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Vegetarian Entrees",
+      "Item": "Vegetable Fajitas",
+      "Price": 15,
+      "Description": "Sizzling peppers, onions, zucchini, mushrooms, and squash with tortillas, rice, beans, pico de gallo, crema, and guacamole.",
+      "upsell_prompt": "Would you like to add queso or extra tortillas?"
+    },
+    {
+      "Category": "Vegetarian",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Vegetarian Entrees",
+      "Item": "Vegetable Enchiladas",
+      "Price": 14,
+      "Description": "Three corn tortillas filled with seasonal vegetables, topped with enchilada sauce and cheese, served with rice and beans.",
+      "upsell_prompt": "Would you like to add guacamole or street corn?"
+    },
+    {
+      "Category": "Vegetarian",
+      "Sub category": "Vegetarian Entrees",
+      "under subcategory": "Vegetarian Entrees",
+      "Item": "Black Bean Tostadas",
+      "Price": 13,
+      "Description": "Two crisp corn tostadas with black beans, lettuce, pico de gallo, avocado, cotija, and crema.",
+      "upsell_prompt": "Would you like to add queso or a side salad?"
+    },
+    {
+      "Category": "Sides",
+      "Sub category": "Sides",
+      "under subcategory": "Rice & Beans",
+      "Item": "Mexican Rice",
+      "Price": 4,
+      "Description": "Tomato-seasoned rice with cilantro.",
+      "upsell_prompt": "Would you like to add refried or black beans?"
+    },
+    {
+      "Category": "Sides",
+      "Sub category": "Sides",
+      "under subcategory": "Rice & Beans",
+      "Item": "Refried Beans",
+      "Price": 4,
+      "Description": "Creamy pinto beans topped with queso fresco.",
+      "upsell_prompt": "Would you like to add Mexican rice?"
+    },
+    {
+      "Category": "Sides",
+      "Sub category": "Sides",
+      "under subcategory": "Rice & Beans",
+      "Item": "Black Beans",
+      "Price": 4,
+      "Description": "Seasoned black beans with cilantro.",
+      "upsell_prompt": "Would you like to add Mexican rice?"
+    },
+    {
+      "Category": "Sides",
+      "Sub category": "Sides",
+      "under subcategory": "Extras",
+      "Item": "Side Guacamole",
+      "Price": 4,
+      "Description": "Fresh avocado, lime, cilantro, tomato, and onion.",
+      "upsell_prompt": "Would you like to add chips?"
+    },
+    {
+      "Category": "Sides",
+      "Sub category": "Sides",
+      "under subcategory": "Extras",
+      "Item": "Side Queso",
+      "Price": 4,
+      "Description": "Warm melted cheese sauce.",
+      "upsell_prompt": "Would you like to add chips?"
+    },
+    {
+      "Category": "Sides",
+      "Sub category": "Sides",
+      "under subcategory": "Extras",
+      "Item": "Extra Tortillas",
+      "Price": 2,
+      "Description": "Choice of corn or flour tortillas.",
+      "upsell_prompt": "Would you like to add a side of rice and beans?"
+    },
+    {
+      "Category": "Desserts",
+      "Sub category": "Desserts",
+      "under subcategory": "Desserts",
+      "Item": "Churros",
+      "Price": 8,
+      "Description": "Cinnamon-sugar churros served with chocolate dipping sauce.",
+      "upsell_prompt": "Would you like to add Mexican hot chocolate or coffee?"
+    },
+    {
+      "Category": "Desserts",
+      "Sub category": "Desserts",
+      "under subcategory": "Desserts",
+      "Item": "Tres Leches Cake",
+      "Price": 7,
+      "Description": "Vanilla sponge cake soaked in three milks and topped with whipped cream.",
+      "upsell_prompt": "Would you like to add Mexican hot chocolate or coffee?"
+    },
+    {
+      "Category": "Desserts",
+      "Sub category": "Desserts",
+      "under subcategory": "Desserts",
+      "Item": "Flan",
+      "Price": 7,
+      "Description": "Silky vanilla custard with caramel sauce.",
+      "upsell_prompt": "Would you like to add Mexican hot chocolate or coffee?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Non-Alcoholic",
+      "under subcategory": "Agua Frescas",
+      "Item": "Horchata",
+      "Price": 4,
+      "Description": "Sweet cinnamon-rice drink served over ice.",
+      "upsell_prompt": "Would you like to add churros?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Non-Alcoholic",
+      "under subcategory": "Agua Frescas",
+      "Item": "Jamaica",
+      "Price": 4,
+      "Description": "Chilled hibiscus agua fresca with a bright, tart-sweet flavor.",
+      "upsell_prompt": "Would you like to add churros?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Non-Alcoholic",
+      "under subcategory": "Soft Drinks",
+      "Item": "Fountain Soda",
+      "Price": 3,
+      "Description": "Choice of cola, lemon-lime soda, root beer, or iced tea.",
+      "upsell_prompt": "Would you like to add chips and salsa?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Non-Alcoholic",
+      "under subcategory": "Soft Drinks",
+      "Item": "Mexican Coca-Cola",
+      "Price": 4,
+      "Description": "Glass-bottle Mexican-style cola.",
+      "upsell_prompt": "Would you like to add chips and salsa?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Alcoholic",
+      "under subcategory": "Margaritas",
+      "Item": "Classic Margarita",
+      "Price": 11,
+      "Description": "Tequila, orange liqueur, fresh lime, and agave; served on the rocks or frozen.",
+      "upsell_prompt": "Would you like to make it a large or add a flavor?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Alcoholic",
+      "under subcategory": "Margaritas",
+      "Item": "House Margarita Pitcher",
+      "Price": 32,
+      "Description": "A shareable pitcher of house margaritas.",
+      "upsell_prompt": "Would you like to add chips, salsa, or queso for the table?"
+    },
+    {
+      "Category": "Beverages (Drinks)",
+      "Sub category": "Alcoholic",
+      "under subcategory": "Beer",
+      "Item": "Mexican Lager",
+      "Price": 6,
+      "Description": "Please ask your server about current selections.",
+      "upsell_prompt": "Would you like to add tacos or nachos?"
+    }
+  ]
+}
