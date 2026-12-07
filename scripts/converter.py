@@ -15,6 +15,6 @@ def convert(xlsx_path):
 
 
 if __name__ == "__main__":
-    # python converter.py Data/file1.xlsx Data/file2.xlsx
+    # python scripts/converter.py Data/file1.xlsx Data/file2.xlsx
     for f in sys.argv[1:]:
         print("wrote", convert(f))

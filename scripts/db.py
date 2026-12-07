@@ -4,9 +4,9 @@ from pathlib import Path
 
 from sqlmodel import Session, delete
 
-from schema import MenuItem, Restaurant, create_tables, engine
+from app.schema import MenuItem, Restaurant, create_tables, engine
 
-DATA = Path(__file__).parent / "Data"
+DATA = Path(__file__).parent.parent / "Data"
 
 RESTAURANTS = {
     "mexican":   ("Mexican_Restaurant_Menu_Draft.json", 6.625),

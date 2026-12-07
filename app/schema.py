@@ -3,7 +3,7 @@ from pathlib import Path
 
 from sqlmodel import Field, Session, SQLModel, create_engine
 
-DB_PATH = Path(__file__).parent / "restaurant.db"
+DB_PATH = Path(__file__).parent.parent / "restaurant.db"
 
 # To move to NeonDB/Postgres later, only this URL changes
 engine = create_engine(

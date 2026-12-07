@@ -3,9 +3,9 @@ from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 from sqlmodel import Session, select
 
-from cart import Cart
-from errors import InvalidRequestError, NotFoundError
-from schema import MenuItem, Order, OrderItem, Restaurant, get_session
+from app.cart import Cart
+from app.errors import InvalidRequestError, NotFoundError
+from app.schema import MenuItem, Order, OrderItem, Restaurant, get_session
 
 carts = {}
 

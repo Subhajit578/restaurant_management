@@ -1,6 +1,6 @@
 from decimal import Decimal, ROUND_HALF_UP
 
-from errors import InvalidRequestError
+from app.errors import InvalidRequestError
 
 CENT = Decimal("0.01")
 
